@@ -6,7 +6,7 @@ voltage divider circuits along with a 2^N-1:N priority encoder.It’s suitable f
 ### Disadvantages
 * These ADC are more power-consuming as compared to ADCs implemented with different techniques.
 * It is a limited resolution of up to 8-bits.
-* Increase bits lead to a large die area. With an 8-bit resolution, it needs a die area big enough to accommodate 255 comparators (2^N-1).
+* Increase bits lead to a large  die area. With an 8-bit resolution, it needs a die area big enough to accommodate 255 comparators (2^N-1).
 * The resistors and comparators should be matched to provide an accurate reference voltage to the comparators by the voltage divider network.
 ###  Applications
 * Satellite communication
