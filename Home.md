@@ -12,3 +12,5 @@ voltage divider circuits along with a 2^N-1:N priority encoder.It’s suitable f
 * Satellite communication
 * Radar processing
 * Oscilloscopes
+
+## REFERENCE CIRCUIT AND CIRCUIT DETAILS
