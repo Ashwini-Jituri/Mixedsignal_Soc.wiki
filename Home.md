@@ -27,4 +27,4 @@ The resistive voltage divider as the name suggests is a simple circuit network o
 The working of a comparator is quite simple. The input voltage is connected to the positive terminal while the other voltage and the reference voltage is connected to the negative terminal of the comparator.
    > If V+ > V- then Vout will be 1 and vout will be 0 if V+ < V-
 
-3.The priority encoder does not produce ambiguous results even if two or more inputs are in a high state simultaneously. Instead, it delivers the binary code on the highest input priority basis. The priority mechanism can either be ascending or descending.
+3. The priority encoder does not produce ambiguous results even if two or more inputs are in a high state simultaneously. Instead, it delivers the binary code on the highest input priority basis. The priority mechanism can either be ascending or descending.
